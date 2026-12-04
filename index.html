@@ -206,6 +206,7 @@ dialog::backdrop { background: var(--scrim) }
       <button type="button" class="start" id="start">Watch a new hire's journey</button>
       <a class="ghost" href="#deploy">Update the portal</a>
       <a class="ghost" href="#logins">Test logins</a>
+      <a class="ghost" href="#roles">Who can do what</a>
       <a class="ghost" href="testing/">Testing guide (test cases)</a>
       <a class="ghost" href="#status">What's done and pending</a>
       <a class="ghost" href="#needed">What's needed to finish</a>
@@ -322,6 +323,16 @@ dialog::backdrop { background: var(--scrim) }
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<section class="logins" id="roles" aria-labelledby="roles-title">
+  <div class="wrap">
+    <h2 id="roles-title">Who can do what (roles)</h2>
+    <p>Each person has one role: <b>Learner</b> (every employee), <b>Trainer</b> (Instructor: builds courses, teaches, grades), <b>Manager</b> (follows their own team), <b>Auditor</b> (read-only compliance) or <b>Super Admin</b> (runs the portal). Every role can also take courses. The old roles Author, Org Admin and Client Admin are no longer used.</p>
+    <p><b>New in December 2026:</b> Trainers can create, edit and publish courses in <b>Courses &amp; Content</b> (removing a course stays with the Super Admin).</p>
+    <p><b>Ticked Manager (“Can also train”):</b> a Manager who also trains people can get the Trainer tools too. A Super Admin opens <b>People &amp; Roles</b> &gt; the person &gt; <b>Edit</b>, ticks <b>Can also train</b> and saves. The Manager then has both the Manager and Trainer tools (Team and Teach menus) at once, without signing in again; untick to take them away. As a Trainer they see records and reports for everyone. PeopleHub sync never changes the tick.</p>
+    <p><a href="roles/"><b>See the full table</b></a> of every module and task by role, or <a href="roles/ASP-RCM-University-Roles.pdf" download><b>download it as PDF</b></a>.</p>
   </div>
 </section>
 

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who can do what – ASP RCM University roles</title>
+<style>
+:root { --ink:#1b1f24; --muted:#59636e; --line:#d8dee4; --head:#f3f5f7; --brand:#0b5cad; --yes:#0f7b3f; --no:#b42318; --note:#fff7e0; --note-line:#e7c35a; }
+* { box-sizing: border-box }
+body { margin: 0; font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--ink); background: #fff }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 40px }
+h1 { font-size: 1.7rem; margin: 0 0 4px }
+.sub { color: var(--muted); margin: 0 0 18px }
+h2 { font-size: 1.1rem; margin: 26px 0 8px; color: var(--brand); page-break-after: avoid }
+p { margin: 6px 0 }
+.roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin: 10px 0 4px }
+.roles div { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: .9rem }
+.roles b { display: block }
+.note { background: var(--note); border: 1px solid var(--note-line); border-radius: 10px; padding: 12px 14px; margin: 16px 0 }
+.note h2 { margin: 0 0 6px; color: var(--ink) }
+.note ul { margin: 6px 0 0 18px; padding: 0 }
+.tbl { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .9rem; page-break-inside: auto }
+tr { page-break-inside: avoid }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: center }
+th { background: var(--head); font-size: .8rem }
+td:first-child, th:first-child { text-align: left; width: 42% }
+.y { color: var(--yes); font-weight: 700 }
+.n { color: var(--no) }
+.new { display: inline-block; background: #e6f0fb; color: var(--brand); font-size: .72rem; font-weight: 700; padding: 0 6px; border-radius: 6px; margin-left: 4px }
+.legend { color: var(--muted); font-size: .85rem; margin-top: 18px }
+.legend p { margin: 3px 0 }
+.back { font-size: .9rem }
+@media print {
+  body { font-size: 11px }
+  .wrap { padding: 0; max-width: none }
+  .back { display: none }
+  table { min-width: 0 }
+  th, td { padding: 3px 6px }
+  h2 { margin-top: 14px }
+  @page { size: A4; margin: 12mm }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="back"><a href="../">&larr; Back to the walkthrough</a></p>
+<h1>Who can do what</h1>
+<p class="sub">ASP RCM University – roles and what each one can open. December 2026.</p>
+
+<div class="roles">
+  <div><b>Learner</b>Every employee. Takes training.</div>
+  <div><b>Trainer</b>(Instructor) Builds courses, teaches, grades.</div>
+  <div><b>Manager</b>Follows their own team's training.</div>
+  <div><b>Auditor</b>Read-only compliance review.</div>
+  <div><b>Super Admin</b>Runs the portal. Everything.</div>
+</div>
+<p>Every role is also a learner, so everyone can take courses. Each person has one role. The old roles Author, Org Admin and Client Admin are no longer used.</p>
+
+<div class="note">
+  <h2>Ticked Manager (“Can also train”)</h2>
+  <p>A Manager who also trains people can be given the Trainer tools as well, without changing their role.</p>
+  <ul>
+    <li>A Super Admin opens <b>People &amp; Roles</b> &gt; the person &gt; <b>Edit</b>, ticks <b>Can also train</b> and saves. The tick is shown only when the role is Manager.</li>
+    <li>The Manager then has <b>both</b> the Manager and the Trainer columns below, and sees both the <b>Team</b> and <b>Teach</b> menus.</li>
+    <li>It works at once (no need to sign in again). Untick it to take the Trainer tools away again.</li>
+    <li>As a Trainer they see records and reports for everyone, not only their own team.</li>
+    <li>Changing the person to another role clears the tick. PeopleHub sync never changes it.</li>
+  </ul>
+</div>
+
+<h2>Learning (everyone)</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Home, Course Catalog</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>My Learning (paths, ramp, skills, notes, rewards)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Weekly Courses (take lessons and tests)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Command Center (read updates)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Classroom Sessions (book a place)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Practice simulators</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>My Training Record (transcript, certificates, scorecard, policies)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Messages, Notifications, Help &amp; Q&amp;A</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<h2>Content and teaching</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Create, edit and publish courses (Courses &amp; Content)<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Build lessons, quizzes and exams; choose who sees a course<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Remove a course</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Paths &amp; Plans</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Weekly Courses setup</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Content to Video</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Assessments library</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>SOP to course (draft)</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Question Bank</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>SCORM packages</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Info pages (CMS)</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Grading, Instructor Dashboard</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Assessment Results</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Command Center: add updates</td><td class="n">✗</td><td>⚙</td><td>⚙</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Command Center: Excel import and settings</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<h2>Team and performance</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>My Team (own direct reports)</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Scorecards</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Readiness, Weekly Readiness</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Manager readiness and Client portal simulators</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Training Records</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Reports (view and export)</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Training Dashboard, Scheduled Reports, Report Builder</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Insights, xAPI</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<h2>Enrolment and people</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Enrollments, Assignment Rules, Completions</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Ramp Programs</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>People &amp; Roles (add, edit, roles, “Can also train”, disable)</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>PeopleHub Sync</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Teams, Departments, Locations, Groups</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Invitations, Bulk Upload</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Microsoft Sign-in, Single Sign-On</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<h2>Communication</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Announcements, Posters &amp; Flyers</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Email (templates, Off/Test/Live, outbox)</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Distribution Groups, Automation (reminders)</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<h2>Compliance and system</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Compliance Review, Audit Log</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓ read-only</td><td class="y">✓</td></tr>
+<tr><td>Certification Programs, Policies, Reminders</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Data Retention</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Webhooks, API Management, Error Logs</td><td class="n">✗</td><td class="y">✓*</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Backup &amp; Export, Tenants</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
+<div class="legend">
+  <p><b>Trainer</b> = the Instructor role, or a Manager with “Can also train” ticked (a ticked Manager has both the Trainer and Manager columns).</p>
+  <p><b>NEW</b> = added in the December 2026 update. ⚙ = the Super Admin chooses this in Command Center settings. * = opened by direct link only; not in the Trainer's menu.</p>
+</div>
+</div>
+</body>
+</html>
