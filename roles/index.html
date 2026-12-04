@@ -69,6 +69,19 @@ td:first-child, th:first-child { text-align: left; width: 42% }
   </ul>
 </div>
 
+<div class="note">
+  <h2>Clients &amp; LOBs (how it works)<span class="new">NEW</span></h2>
+  <ul>
+    <li>There is one list of clients (business) and one list of Lines of Business (LOB). An LOB such as Payment Posting is the same for every client. A Super Admin keeps both lists under <b>People &amp; Roles &gt; Clients &amp; LOBs</b>.</li>
+    <li>People are tagged with them, like Teams: one by one (Edit), several at once in People &amp; Roles, or from an Excel sheet. A person can have several clients and several LOBs. PeopleHub does not send these; an admin sets them.</li>
+    <li><b>Command Center:</b> an update for a client is seen by the people tagged with that client; an update for an LOB is seen by the people tagged with that LOB. A person with <b>no</b> tags sees <b>all</b> updates.</li>
+    <li>Managers and Super Admins always see all updates (a ticked Manager too). Learners, Trainers and Auditors see their own clients and LOBs.</li>
+    <li>Tags also decide who gets a course when they are used in “Who is this for”, an assignment rule or a Weekly course. They do not open any other part of the portal.</li>
+    <li>Everyone sees their own Client / Business, LOB and Teams on the home page and in the name menu at the top right.</li>
+    <li>Team lead is no longer shown on Teams.</li>
+  </ul>
+</div>
+
 <h2>Learning (everyone)</h2>
 <div class="tbl"><table>
 <thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
@@ -76,7 +89,7 @@ td:first-child, th:first-child { text-align: left; width: 42% }
 <tr><td>Home, Course Catalog</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>My Learning (paths, ramp, skills, notes, rewards)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>Weekly Courses (take lessons and tests)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
-<tr><td>Command Center (read updates)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Command Center (read updates; which ones: see Clients &amp; LOBs)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>Classroom Sessions (book a place)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>Practice simulators</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>My Training Record (transcript, certificates, scorecard, policies)</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
@@ -131,6 +144,22 @@ td:first-child, th:first-child { text-align: left; width: 42% }
 <tr><td>Microsoft Sign-in, Single Sign-On</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
 </tbody></table></div>
 
+<h2>Clients &amp; LOBs</h2>
+<div class="tbl"><table>
+<thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
+<tbody>
+<tr><td>Clients &amp; LOBs page: add, rename, hide<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Tag people with Client / LOB (one by one, several at once, Excel import)<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>See own Client / LOB / Teams on the home page and name menu<span class="new">NEW</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Command Center: sees all updates<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Command Center: sees updates for own Client / LOB only (all, if untagged)<span class="new">NEW</span></td><td class="y">✓</td><td class="y">✓</td><td>–</td><td class="y">✓</td><td>–</td></tr>
+<tr><td>Use Client / LOB in “Who is this for” (course audience)<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Use Client / LOB in assignment rules and Weekly course audience<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Filter Reports and Training Records by Client / LOB<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td></tr>
+<tr><td>Filter Scorecards by Client / LOB<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Filter Weekly Readiness by Client / LOB<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="y">✓ own team</td><td class="n">✗</td><td class="y">✓</td></tr>
+</tbody></table></div>
+
 <h2>Communication</h2>
 <div class="tbl"><table>
 <thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
@@ -153,6 +182,7 @@ td:first-child, th:first-child { text-align: left; width: 42% }
 
 <div class="legend">
   <p><b>Trainer</b> = the Instructor role, or a Manager with “Can also train” ticked (a ticked Manager has both the Trainer and Manager columns).</p>
+  <p><b>Managers</b> see Reports, Training Records and Scorecards for their own team only, so they get no Client / LOB filter there.</p>
   <p><b>NEW</b> = added in the December 2026 update. ⚙ = the Super Admin chooses this in Command Center settings. * = opened by direct link only; not in the Trainer's menu.</p>
 </div>
 </div>
