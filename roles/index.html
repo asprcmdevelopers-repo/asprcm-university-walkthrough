@@ -73,10 +73,11 @@ td:first-child, th:first-child { text-align: left; width: 42% }
   <h2>Clients &amp; LOBs (how it works)<span class="new">NEW</span></h2>
   <ul>
     <li>There is one list of clients (business) and one list of Lines of Business (LOB). An LOB such as Payment Posting is the same for every client. A Super Admin keeps both lists under <b>People &amp; Roles &gt; Clients &amp; LOBs</b>.</li>
-    <li>People are tagged with them, like Teams: one by one (Edit), several at once in People &amp; Roles, or from an Excel sheet. A person can have several clients and several LOBs. PeopleHub does not send these; an admin sets them.</li>
-    <li><b>Command Center:</b> an update for a client is seen by the people tagged with that client; an update for an LOB is seen by the people tagged with that LOB. A person with <b>no</b> tags sees <b>all</b> updates.</li>
+    <li><b>Client and LOB come from the Team; they are not set on the person.</b> Each team (People &amp; Roles &gt; Teams) has one or more Client – LOB pairs, for example Client 1 – Payment Posting. Its people get those clients and LOBs; a person in several teams gets those of all of them. PeopleHub does not send these.</li>
+    <li><b>Command Center:</b> an update is seen by people whose team has that client and one of its LOBs (as a pair). A person in no team with pairs sees <b>all</b> updates.</li>
     <li>Managers and Super Admins always see all updates (a ticked Manager too). Learners, Trainers and Auditors see their own clients and LOBs.</li>
-    <li>Tags also decide who gets a course when they are used in “Who is this for”, an assignment rule or a Weekly course. They do not open any other part of the portal.</li>
+    <li>Clients and LOBs also decide who gets a course when they are used in “Who is this for”, an assignment rule or a Weekly course. They do not open any other part of the portal.</li>
+    <li><b>Except these people:</b> “Who is this for”, assignment rules, Weekly courses and Enroll can leave chosen people out, even when they belong to the group.</li>
     <li>Everyone sees their own Client / Business, LOB and Teams on the home page and in the name menu at the top right.</li>
     <li>Team lead is no longer shown on Teams.</li>
   </ul>
@@ -149,10 +150,10 @@ td:first-child, th:first-child { text-align: left; width: 42% }
 <thead><tr><th>Module / task</th><th>Learner</th><th>Trainer</th><th>Manager</th><th>Auditor</th><th>Super Admin</th></tr></thead>
 <tbody>
 <tr><td>Clients &amp; LOBs page: add, rename, hide<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
-<tr><td>Tag people with Client / LOB (one by one, several at once, Excel import)<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+<tr><td>Give a Team its Client – LOB pairs; put people in teams<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
 <tr><td>See own Client / LOB / Teams on the home page and name menu<span class="new">NEW</span></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
 <tr><td>Command Center: sees all updates<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td></tr>
-<tr><td>Command Center: sees updates for own Client / LOB only (all, if untagged)<span class="new">NEW</span></td><td class="y">✓</td><td class="y">✓</td><td>–</td><td class="y">✓</td><td>–</td></tr>
+<tr><td>Command Center: sees updates for own Client / LOB only (from their team; all, if none)<span class="new">NEW</span></td><td class="y">✓</td><td class="y">✓</td><td>–</td><td class="y">✓</td><td>–</td></tr>
 <tr><td>Use Client / LOB in “Who is this for” (course audience)<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
 <tr><td>Use Client / LOB in assignment rules and Weekly course audience<span class="new">NEW</span></td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
 <tr><td>Filter Reports and Training Records by Client / LOB<span class="new">NEW</span></td><td class="n">✗</td><td class="y">✓</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td></tr>
